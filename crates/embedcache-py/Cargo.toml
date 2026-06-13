@@ -20,4 +20,4 @@ embedcache-core = { path = "../embedcache-core", version = "0.1.0" }
 # PyO3 with abi3-py310 for one-wheel-fits-3.10–3.13.
 pyo3 = { version = "0.23", features = ["abi3-py310", "extension-module"] }
 # numpy <-> ndarray zero-copy. f32 is the canonical embedding dtype.
-numpy = "0.23"
+numpy = "0.29"
