@@ -19,7 +19,7 @@ categories = ["caching", "science"]
 # Embedded ACID KV store. redb is actively maintained and has a single-file
 # format that survives unclean shutdowns; sled was rejected because the
 # maintainer paused work.
-redb = "2.2"
+redb = "4.1"
 # Fast cryptographic hash for content-addressed cache keys. blake3 is ~5x
 # faster than sha-256 on the kind of payloads (LLM prompt strings + model
 # name) we hash.
